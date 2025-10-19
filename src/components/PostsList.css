@@ -6,8 +6,8 @@
 .card {
     width: 100%;
     justify-content: left;
-    margin: 20px;
-    box-shadow: 0 6px 8px rgb(114, 23, 130);
+    margin: 10px;
+    box-shadow: 0 6px 8px rgb(0, 0, 0, 0.5);
 }
 
 .card-title {
@@ -20,5 +20,6 @@
 
 ul {
     list-style-type: none;
-    justify-content: left;
+    text-align: left;
+    margin: auto;
 }

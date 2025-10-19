@@ -47,6 +47,7 @@ function PostLists() {
                             <div className="card-body">
                                 <h4 className="card-title">{post.title}</h4>
                                 <p className="card-text">{post.body}</p>
+                                <p className="card-text">by reporter: {post.id}</p>
                             </div>
                         </div>
                     </li>
